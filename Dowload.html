@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Download.CSS" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <img
+        src="https://www.sbku.edu.kh/assets/img/science.gif"
+        alt=""
+        width="100%"
+      />
+
+      <div class="header">
+        <div class="menu">
+          <div class="menu_bar">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="subject.html">Subjects</a></li>
+              <li><a href="service.html">Services</a></li>
+              <li><a href="Dowload.html">Download</a></li>
+              <li><a href="">About Us</a></li>
+            </ul>
+          </div>
+
+          <div class="log">
+            <ul>
+              <li><a href="Login.html">Login</a></li>
+              <li><a href="">Register</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main -->
+      <div class="main">
+        <div class="top"><h3>Font</h3></div>
+
+        <div class="bottom">
+          <a href="#" class="download">Khmer Unicode Office</a>
+          <a href="#" class="download">Khmer Unicode Design</a>
+        </div>
+
+        <!-- Box2 -->
+        <div class="top2"><h3>Computer Reparing</h3></div>
+
+        <div class="bottom2">
+          <a href="#" class="download">Winrar</a>
+          <a href="#" class="download">Taskkiller</a>
+          <a href="#" class="download">DeepFreeze For Window 7</a>
+          <a href="#" class="download">USB Security</a>
+        </div>
+
+        <!-- Box3 -->
+        <div class="top3"><h3>Office</h3></div>
+
+        <div class="bottom3">
+          <a href="#" class="download">Save Word to PDF file</a>
+        </div>
+
+        <!-- Box4 -->
+        <div class="top4"><h3>Player</h3></div>
+
+        <div class="bottom4">
+          <a href="#" class="download">Flash Player 10.2</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="address">
+        <address>
+          Address: Tropang Kroper Village, Krang Mkak Commune, Angk Snuol
+          District, Kandal Province
+        </address>
+      </div>
+
+      <div class="credit">
+        <small>&#169; Web design by SBKU developer</small>
+      </div>
+    </footer>
+
+    <!-- WORKING SCRIPT -->
+    <script>
+      document.querySelectorAll("a.download").forEach((link) => {
+        link.addEventListener("click", function (e) {
+          e.preventDefault(); // stop opening the link
+
+          let ask = confirm("Do you want to download this file?");
+          if (ask) {
+            alert("It is not available");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
